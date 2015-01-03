@@ -5,6 +5,7 @@ _https://yadi.sk/i/EjHgQ3gUdmWY9_
 2. Hindu Yoga
 _https://yadi.sk/i/0zmCrfTBdmWWu_
 3. Bhuddist Meditation
+_https://i.imgur.com/WuvekpE.jpg_
 _https://raw.githubusercontent.com/Adaptiveprism/Asclepius/master/Bhuddist%20Meditation.txt_
 4. Tibetan Breathing Exercises
 _http://www.scribd.com/doc/32476168/The-Ten-Tibetan-Breaths_
