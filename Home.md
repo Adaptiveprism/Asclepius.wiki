@@ -1,4 +1,4 @@
-Compilation of Eastern Healing Practices
+Compilation of Eastern Healing Practices:
 
 1. Sikh Kriyas
 _https://yadi.sk/i/EjHgQ3gUdmWY9_
