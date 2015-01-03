@@ -1,15 +1,15 @@
 Compilation of Eastern Healing Practices
 
 1. Sikh Kriyas
-_https://yadi.sk/i/EjHgQ3gUdmWY9_
+-https://yadi.sk/i/EjHgQ3gUdmWY9
 2. Hindu Yoga
-_https://yadi.sk/i/0zmCrfTBdmWWu_
+-https://yadi.sk/i/0zmCrfTBdmWWu
 3. Bhuddist Meditation
-_https://github.com/Adaptiveprism/Asclepius/edit/master/Bhuddist%20Meditation.txt_
+-https://raw.githubusercontent.com/Adaptiveprism/Asclepius/master/Bhuddist%20Meditation.txt
 4. Tibetan Breathing Exercises
-_http://www.scribd.com/doc/32476168/The-Ten-Tibetan-Breaths_
+-http://www.scribd.com/doc/32476168/The-Ten-Tibetan-Breaths
 5. Taoist Tai Chi
-_http://vimeo.com/14250730_
+-http://vimeo.com/14250730
 
 I recommend a daily practice. This is essential for discipline.
 
