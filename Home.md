@@ -8,7 +8,7 @@ Compilation of Eastern Healing Practices
 -Text file included in repository, https://i.imgur.com/WuvekpE.jpg
 4. Tibetan Breathing Exercises
 -http://www.scribd.com/doc/32476168/The-Ten-Tibetan-Breaths
-5. Chinese Tai Chi
+5. Taoist Tai Chi
 -http://vimeo.com/14250730
 
 I recommend a daily practice. This is essential for discipline.
