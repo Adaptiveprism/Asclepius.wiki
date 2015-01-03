@@ -12,7 +12,7 @@ _http://www.scribd.com/doc/32476168/The-Ten-Tibetan-Breaths_
 5. Taoist Tai Chi
 _http://vimeo.com/14250730_
 
-I recommend a daily practice. This is essential for discipline.
+I recommend a daily practice. This is essential for discipline. Zeal and intensity throughout the exercises is required.
 
 It should take you approximately an hour to complete one of the above, with the exception of the Tai Chi.
 
