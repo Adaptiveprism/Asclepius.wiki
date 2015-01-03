@@ -1,9 +1,9 @@
 Compilation of Eastern Healing Practices
 
 1. Sikh Kriyas
--https://yadi.sk/i/negmmQdXdmPYv
+-https://yadi.sk/i/EjHgQ3gUdmWY9
 2. Hindu Yoga
--https://yadi.sk/i/DQRm5UMPdmPcr
+-https://yadi.sk/i/0zmCrfTBdmWWu
 3. Bhuddist Meditation
 -Text file included in repository, https://i.imgur.com/WuvekpE.jpg
 4. Tibetan Breathing Exercises
