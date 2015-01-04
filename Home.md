@@ -18,4 +18,4 @@ It should take you approximately an hour to complete one of the above, with the 
 
 After the Kriya, Yoga, and Tibetan Breaths lay in Savasana for 10-20 minutes so the nervous system can integrate the changes. _http://www.yogajournal.com/pose/corpse-pose/_
 
-Confused? Start Here: _https://raw.githubusercontent.com/Adaptiveprism/Asclepius/master/Start%20Here.txt_
+_https://github.com/Adaptiveprism/Asclepius_
