@@ -16,6 +16,6 @@ I recommend a daily practice. This is essential for discipline. Zeal and intensi
 
 It should take you approximately an hour to complete one of the above, with the exception of the Tai Chi.
 
-After the Kriya, Yoga, and Tibetan Breaths lay in Shavasana for 10-20 minutes so the nervous system can integrate the changes. _https://en.wikipedia.org/wiki/Shavasana_
+After the Kriya, Yoga, and Tibetan Breaths lay in Shavasana for 20-30 minutes so the nervous system can integrate the changes. _https://en.wikipedia.org/wiki/Shavasana_
 
 _https://github.com/Adaptiveprism/Asclepius_
